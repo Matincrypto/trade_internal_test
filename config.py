@@ -17,7 +17,7 @@ STRATEGY_API = {
 # 2. WALLEX EXCHANGE API CONFIGURATION
 # ==============================================================================
 WALLEX_API = {
-    "API_KEY": "16452|hHtZAYX8YU1pHZdpfJ8AIIdeJ1d94UY699AdM8pB", # <-- IMPORTANT: Replace with your actual key
+    "API_KEY": "16843|PfXFunP7ZM2ZTdCUg5CjYX5jtYxm7QGBUIsJctTS", # <-- IMPORTANT: Replace with your actual key
     "BASE_URL": "https://api.wallex.ir",
     "ENDPOINTS": {
         "ALL_MARKETS": "/hector/web/v1/markets",
@@ -54,4 +54,5 @@ DATABASE = {
     "user": "bot_user",
     "password": "YourStrongPassword123!", # <-- IMPORTANT: Replace with your password
     "database": "trade_internal"
+
 }
