@@ -51,8 +51,8 @@ BOT = {
 # ==============================================================================
 DATABASE = {
     "host": "localhost",
-    "user": "bot_user",
-    "password": "YourStrongPassword123!", # <-- IMPORTANT: Replace with your password
-    "database": "trade_internal"
-
+    "user": "bot_user_test",              # کاربری که در مرحله ۳ ساختید
+    "password": "YourStrongPassword123!", # رمزی که در مرحله ۳ گذاشتید
+    "database": "trade_internal_test"     # دیتابیس جدید
 }
+
