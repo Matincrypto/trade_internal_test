@@ -2,3 +2,7 @@
 requests
 mysql-connector-python
 pytz
+python-telegram-bot  # <-- جدید: برای ربات تلگرام
+bcrypt               # <-- جدید: برای هش کردن (Hashing) پسوردها (یک طرفه)
+cryptography         # <-- جدید: برای رمزنگاری (Encrypt) کردن API Key ها (دو طرفه)
+python-dotenv
